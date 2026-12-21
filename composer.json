@@ -12,7 +12,7 @@
         "laravel/nightwatch": "^1.10",
         "laravel/reverb": "^1.7",
         "laravel/tinker": "^2.10.1",
-        "league/commonmark": "2.7",
+        "league/commonmark": "2.10.15",
         "livewire/livewire": "3.6.4",
         "livewire/volt": "^1.0",
         "sentry/sentry-laravel": "^4.20",
